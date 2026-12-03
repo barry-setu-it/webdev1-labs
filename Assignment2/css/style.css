@@ -41,6 +41,13 @@ body.page3 {
     /*background-image: url(../images/jess2.jpg);*/
 }
 
+body.page4 {
+    background-color: rgb(11, 2, 2);
+    /* colours sampled from pint of guiness pic*/
+    background-image: radial-gradient(circle farthest-side at left top, rgb(76, 51, 34) 15%, rgb(11, 2, 2) 80%);
+    color: whitesmoke;
+}
+
 a:hover {
     background: rgba(0, 0, 0, 0.5);
 }
@@ -184,4 +191,74 @@ table#pastaTable tr:nth-of-type(odd) {
 
 table#pastaTable tr:hover {
     background: whitesmoke;
+}
+
+.form-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 1.4em;
+    gap: 2em;   
+}
+
+.form-row>label,
+.form-row>p,
+.form-row>legend {
+    flex: 0 1 20%;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+
+.checkbox-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5em;
+}
+
+form input,
+form select {
+    flex: 1;
+    padding: 0.5em;
+    margin-bottom: 1em;
+}
+
+.check>label {
+    display: block;
+}
+
+form#questions input[type="text"]:valid,
+form#questions input[type="date"]:valid,
+form#questions input[type="email"]:valid,
+form#questions input[type="number"]:valid {
+    color: green;
+}
+
+/* Unmatched */
+form#questions input[type="text"]:invalid,
+form#questions input[type="date"]:invalid,
+form#questions input[type="email"]:invalid,
+form#questions input[type="number"]:invalid {
+    color: red;
+    border-color: red;
+}
+
+
+body.page4 main {
+    display: flex;
+
+
+}
+
+section#form {
+    flex: 1;
+}
+
+section#image {
+    display: flex;
+    justify-content: flex-end;
+    flex: 0 0 300px;
+}
+
+body.page4 figure {
+    background-color: black;
 }

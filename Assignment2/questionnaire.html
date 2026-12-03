@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="css/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CA2 Barry Mc Crea</title>
+
+</head>
+
+<body class="page4">
+
+
+    <nav id="navCA1">
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="pets.html">Our Pets</a></li>
+            <li><a href="pasta.html">Pasta</a></li>
+            <li><a class="active" href="Questionnaire.html">Questionnaire</a></li>
+
+        </ul>
+    </nav>
+
+    <div id="container">
+        <header>
+            <h1>Welcome to the "Keg" section!</h1>
+        </header>
+        <main>
+            <section id="form">
+                <h2>Contact Us</h2>
+
+
+                <form id="questions">
+
+
+                    <div class="form-row">
+                        <label>Are you old enough to drink?</label>
+                        <div class="radio-group">
+                            <label for="above18Yes"><input type="radio" name="ageCheck" id="above18Yes" value="yes"
+                                    checked="checked">
+                                Yes</label>
+                            <label for="above18No"><input type="radio" name="ageCheck" id="above18No" value="no">
+                                No</label>
+                        </div>
+                    </div>
+                    <br>
+                    <div class="form-row">
+                        <label for="age">Age</label>
+                        <input type="number" name="age" id="age" min="18" required
+                            title="Please enter your age (must be over 18!).">
+
+                    </div>
+
+                    <div class="form-row">
+                        <label for="dateBirth">Date of Birth</label>
+                        <input type="date" name="dateBirth" id="dateBirth" required
+                            title="Please select your date of birth.">
+                    </div>
+
+                    <div class="form-row">
+                        <label for="beerRating">Rate your favourite beer</label>
+                        <input type="range" name="beerRating" id="beerRating" min="1" max="10" value="5">
+                    </div>
+
+                    <div class="form-row">
+                        <label for="beerStyle">Favourite type of beer?</label>
+                        <select name="beerStyle" id="beerStyle" required>
+                            <option value="">Choose a style</option>
+                            <option value="stout">Stout</option>
+                            <option value="lager">lager</option>
+                            <option value="ipa">IPA</option>
+                            <option value="ale">Ale</option>
+                            <option value="weiss">Weissbier</option>
+                        </select>
+                    </div>
+
+
+                    <div class="form-row">
+                        <label>How do you prefer to drink it?</label>
+                        <div class="checkbox-group">
+                            <label for="can"><input type="checkbox" id="can" name="can" value="can"> I prefer
+                                cans</label>
+                            <label for="bottle"><input type="checkbox" id="bottle" name="bottle" value="bottle"> I
+                                prefer bottles</label>
+                            <label for="pintGlass"><input type="checkbox" id="pintGlass" name="pintGlass"
+                                    value="pintGlass"> I prefer pint glasses</label>
+                        </div>
+                    </div>
+
+                    <div class="form-row">
+                        <label for="contactemail">Email</label>
+                        <input type="email" name="contactemail" id="contactemail" required
+                            pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+                            title="Please enter a valid email address.">
+                    </div>
+
+                    <div class="form-row">
+                        <label for="contactname">Name</label>
+                        <input type="text" name="contactname" id="contactname" autofocus required
+                            pattern="[A-Z][a-z]+( [A-Z][a-z]+)*"
+                            title="Please enter your first and last name, starting with capital letters.">
+                    </div>
+
+                    <div class="form-row">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" name="phone" id="phone" placeholder="0871234567" required pattern="[0-9]+"
+                            title="Please enter your phone number">
+                    </div>
+
+                    <div class="form-row">
+                        <label for="message">Message us!</label>
+                        <textarea name="message" id="message" rows="8" cols="40" required
+                            placeholder="Please leave any helpful comments..."></textarea>
+                    </div>
+
+                    <div class="form-row">
+                        <input type="submit" value="Submit">
+                    </div>
+
+                </form>
+            </section>
+
+            <section id="image">
+                <figure>
+                    <img src="images/slainte.jpg" alt="slainte" width="250" height="300">
+                    <figcaption>"Cheers" in Irish</figcaption>
+                </figure>
+            </section>
+
+        </main>
+    </div>
+</body>
+
+</html>
