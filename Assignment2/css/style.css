@@ -48,6 +48,13 @@ body.page4 {
     color: whitesmoke;
 }
 
+body.page5 {
+    background-color: rgb(11, 2, 2);
+    /* colours sampled from pint of guiness pic*/
+    background-image: radial-gradient(circle farthest-side at left top, rgb(76, 51, 34) 15%, rgb(11, 2, 2) 80%);
+    color: whitesmoke;
+}
+
 a:hover {
     background: rgba(0, 0, 0, 0.5);
 }
@@ -262,3 +269,8 @@ section#image {
 body.page4 figure {
     background-color: black;
 }
+
+
+.ui.table thead th.orange {
+  background-color:  rgb(246,209,245);
+  color: black;
