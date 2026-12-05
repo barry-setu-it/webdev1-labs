@@ -51,7 +51,14 @@ body.page4 {
 body.page5 {
     background-color: rgb(11, 2, 2);
     /* colours sampled from pint of guiness pic*/
-    background-image: radial-gradient(circle farthest-side at left top, rgb(76, 51, 34) 15%, rgb(11, 2, 2) 80%);
+    background-image: radial-gradient(circle at top, rgb(76, 51, 34) 15%, rgb(11, 2, 2) 80%);
+    color: whitesmoke;
+}
+
+body.page6 {
+    background-color: rgb(11, 2, 2);
+    /* colours sampled from pint of guiness pic*/
+    background-image: radial-gradient(circle farthest-side at right top, rgb(76, 51, 34) 15%, rgb(11, 2, 2) 80%);
     color: whitesmoke;
 }
 
@@ -59,6 +66,10 @@ a:hover {
     background: rgba(0, 0, 0, 0.5);
 }
 
+a:active {
+    background: rgba(0, 0, 0, 0.5);
+    color: white;
+}
 
 #navCA1 {
     background: rgba(0, 0, 0, 0.8);
@@ -204,7 +215,7 @@ table#pastaTable tr:hover {
     display: flex;
     align-items: center;
     margin-bottom: 1.4em;
-    gap: 2em;   
+    gap: 2em;
 }
 
 .form-row>label,
@@ -217,9 +228,9 @@ table#pastaTable tr:hover {
 
 
 .checkbox-group {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1.5em;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5em;
 }
 
 form input,
@@ -260,7 +271,7 @@ section#form {
     flex: 1;
 }
 
-section#image {
+#imageSlainte {
     display: flex;
     justify-content: flex-end;
     flex: 0 0 300px;
@@ -271,6 +282,80 @@ body.page4 figure {
 }
 
 
-.ui.table thead th.orange {
-  background-color:  rgb(246,209,245);
-  color: black;
+
+.ui.table td.orange {
+    background: rgb(255, 224, 189) !important;     /*had to use Google for the "!important" result on as nothing was changing without it*/
+    color: brown !important;
+}
+
+.ui.table td.blue {
+    background: rgb(181, 201, 230) !important;
+    color: brown !important;
+}
+
+.ui.table th.orange {
+    background: rgb(242, 181, 74) !important;
+    color: black !important;
+}
+
+.ui.table th.blue {
+    background: rgb(119, 159, 210) !important;
+    color: black !important;
+}
+
+.ui.table caption {
+    caption-side: bottom;
+    font-style: italic;
+    text-align: center;
+    color: whitesmoke;
+    padding: 1em;
+}
+
+
+
+.ui.card .description {
+    font-style: italic;
+    font-weight: bold;
+}
+
+.ui.card .date {
+    color: red;
+}
+
+.ui.circular.image.pintGuinness {
+    object-fit: cover;
+    object-position: center 30%;
+    padding: 1em;
+}
+
+.statsFigure {
+    text-align: center;
+    font-style: italic;
+    color: whitesmoke;
+    margin-top: 1.5em;
+}
+
+#navCA1.ui.menu a.item:hover {
+    background: rgba(0, 0, 0, 0.5);
+}
+
+#navCA1.ui.menu a.active.item {
+    background: rgba(0, 0, 0, 0.5);
+}
+
+
+#navCA1.ui.menu {
+    background: rgba(0, 0, 0, 0.8);
+    border-radius: 10px;
+    border: none;
+    margin: 10px 10px;
+}
+
+#navCA1.ui.menu .item {
+    justify-content: center;
+    color: whitesmoke;
+    font-family: serif;
+    font-size: 16px;
+    line-height: 1.5;
+    padding: 14px 10px;
+}

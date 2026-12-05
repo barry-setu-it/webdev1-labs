@@ -3,118 +3,165 @@
 
 <head>
   <meta charset="utf-8">
-  <title></title>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fomantic-ui/2.9.4/semantic.min.css">
   <link rel="stylesheet" href="css/style.css">
-
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Fomantic Tables</title>
 </head>
 
 <body class="page5">
 
-  <div class="ui container">
-    <table class="ui compact striped celled selectable inverted table">
+  <nav id="navCA1" class="ui inverted six item menu">
 
-      <thead>
-        <tr>
-          <th>Name</th>
-          <th>Origin</th>
-          <th>First made in Ireland</th>
-          <th>Manufacturer</th>
-          <th>Type</th>
+    <a class="item" href="index.html">Home</a>
+    <a class="item" href="pets.html">Our Pets</a>
+    <a class="item" href="pasta.html">Pasta</a>
+    <a class="item" href="questionnaire.html">Questionnaire</a>
+    <a class="active item" href="table.html">Tables</a>
+    <a class="item" href="bottles.html">Bottles</a>
+  </nav>
 
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td>Guinness</td>
-          <td>Ireland</td>
-          <td>1759</td>
-          <td>Diageo</td>
-          <td>Stout</td>
+  <div class="ui stackable grid container">
 
-        </tr>
-        <tr>
-          <td>Heineken</td>
-          <td>Netherlands</td>
-          <td>1983</td>
-          <td>Heineken</td>
-          <td>Pale Lager</td>
+    <div class="sixteen wide column center aligned">
+      <h1>Tables in Fomantic UI</h1>
+    </div>
 
-        </tr>
-        <tr>
-          <td>Carlsberg</td>
-          <td>Denmark</td>
-          <td>1988</td>
-          <td>Diageo</td>
-          <td>Pilsner</td>
 
-        </tr>
-        <tr>
-          <td>Bulmers</td>
-          <td>Ireland</td>
-          <td>1935</td>
-          <td>C&C Group</td>
-          <td>Cider</td>
 
-        </tr>
-        
-      </tbody>
+    <div class="sixteen wide column">
+      <table class="ui unstackable compact striped celled selectable center aligned inverted table">
+        <caption>Fig 1: Inverted selectable Fomantic table</caption>
+        <thead>
+          <tr>
+            <th>Name</th>
+            <th>Origin</th>
+            <th>First made in Ireland</th>
+            <th>Manufacturer</th>
+            <th>Type</th>
 
-    </table>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Guinness</td>
+            <td>Ireland</td>
+            <td>1759</td>
+            <td>Diageo</td>
+            <td>Stout</td>
+
+          </tr>
+          <tr>
+            <td>Heineken</td>
+            <td>Netherlands</td>
+            <td>1983</td>
+            <td>Heineken</td>
+            <td>Pale Lager</td>
+
+          </tr>
+          <tr>
+            <td>Carlsberg</td>
+            <td>Denmark</td>
+            <td>1988</td>
+            <td>Diageo</td>
+            <td>Pilsner</td>
+
+          </tr>
+          <tr>
+            <td>Bulmers</td>
+            <td>Ireland</td>
+            <td>1935</td>
+            <td>C&C Group</td>
+            <td>Cider</td>
+
+          </tr>
+
+        </tbody>
+
+      </table>
+    </div>
+
+
+    <div class="sixteen wide column">
+      <table class="ui unstackable compact striped celled center aligned inverted table">
+        <caption>Fig 2: Market Share Table (Showing both Fomantic colour class and override colours by CSS)</caption>
+
+        <thead>
+          <tr>
+            <th>Category</th>
+            <th class="orange">2024</th>
+            <th class="blue">2025</th>
+            <th>% Difference</th>
+
+          </tr>
+        </thead>
+        <tbody>
+          <tr class="blue">
+            <td>Beer</td>
+            <td class="orange">42.1%</td>
+            <td class="blue">43.3%</td>
+            <td>-2.8%</td>
+
+
+          </tr>
+          <tr>
+            <td>Wine</td>
+            <td>29.4%</td>
+            <td>28.2%</td>
+            <td>4.3%</td>
+
+
+          </tr>
+          <tr class="blue">
+            <td>Spirits</td>
+            <td class="orange">22.4%</td>
+            <td class="blue">22.3%</td>
+            <td>0.5%</td>
+
+
+          </tr>
+          <tr>
+            <td>Cider</td>
+            <td>6.1%</td>
+            <td>6.1%</td>
+            <td>0.0%</td>
+
+
+          </tr>
+
+        </tbody>
+
+      </table>
+
+    </div>
+    <div class="ui hidden divider"></div>
+    <div class="ui hidden divider"></div>
+
+
+    <div class="sixteen wide column">
+      <div class="ui inverted four small statistics">
+        <div class="statistic">
+          <div class="value">43.3%</div>
+          <div class="label">Beer</div>
+        </div>
+        <div class="statistic">
+          <div class="value">28.2%</div>
+          <div class="label">Wine</div>
+        </div>
+        <div class="statistic">
+          <div class="value">22.3%</div>
+          <div class="label">Spirits</div>
+        </div>
+        <div class="statistic">
+          <div class="value">6.1%</div>
+          <div class="label">Cider</div>
+        </div>
+      </div>
+      <p class="statsFigure">Fig 3: Fomantic UI Statistics</p>
+    </div>
+
   </div>
 
-  <div><h1>placeholder</h1></div>
-
-  <div class="ui container">
-    <table class="ui compact striped celled selectable inverted table">
-
-      <thead>
-        <tr>
-          <th></th>
-          <th class = "orange">2024</th>
-          <th>2025</th>
-          <th>% Difference</th>
-
-        </tr>
-      </thead>
-      <tbody>
-        <tr class="blue">
-          <td>Beer</td>
-          <td class="orange">42.1%</td>
-          <td>43.3%</td>
-          <td>-2.8%</td>
-          
-
-        </tr>
-        <tr>
-          <td>Wine</td>
-          <td class="orange">29.4%</td>
-          <td>28.2%</td>
-          <td>4.3%</td>
-          
-
-        </tr>
-        <tr class ="blue">
-          <td>Spirits</td>
-          <td class="orange">22.4%</td>
-          <td>22.3%</td>
-          <td>0.5%</td>
-          
-
-        </tr>
-        <tr>
-          <td>Cider</td>
-          <td class = "orange">6.1%</td>
-          <td>6.1%</td>
-          <td>0.0%</td>
-          
-
-        </tr>
-        
-      </tbody>
-
-    </table>
-  </div>
   <script src="https://code.jquery.com/jquery-4.0.0.min.js"
     integrity="sha256-OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao=" crossorigin="anonymous"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/fomantic-ui/2.9.4/semantic.min.js"></script>
